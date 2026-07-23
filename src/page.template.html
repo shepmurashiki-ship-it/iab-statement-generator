@@ -1,0 +1,615 @@
+<!DOCTYPE html>
+<html><head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<script src="c9a81fdd-ed2b-4465-a359-caa6bea810bc"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+
+<title>iAB Learner Statement of Results Generator</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<style>/* cyrillic-ext */
+@font-face {
+  font-family: 'Inter';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url("7aa969ae-1ddd-4e06-8bc6-4ad88a567815") format('woff2');
+  unicode-range: U+0460-052F, U+1C80-1C8A, U+20B4, U+2DE0-2DFF, U+A640-A69F, U+FE2E-FE2F;
+}
+/* cyrillic */
+@font-face {
+  font-family: 'Inter';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url("85ecadd4-153e-459c-95f9-af31b4328bd4") format('woff2');
+  unicode-range: U+0301, U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116;
+}
+/* greek-ext */
+@font-face {
+  font-family: 'Inter';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url("5b19f0ea-4b5f-41eb-bb37-22ac60e5ef08") format('woff2');
+  unicode-range: U+1F00-1FFF;
+}
+/* greek */
+@font-face {
+  font-family: 'Inter';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url("443c20c6-741f-4f59-8503-1f74b8a706e5") format('woff2');
+  unicode-range: U+0370-0377, U+037A-037F, U+0384-038A, U+038C, U+038E-03A1, U+03A3-03FF;
+}
+/* vietnamese */
+@font-face {
+  font-family: 'Inter';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url("6b6da2a3-f16b-4e24-b9eb-fe3325fed5a7") format('woff2');
+  unicode-range: U+0102-0103, U+0110-0111, U+0128-0129, U+0168-0169, U+01A0-01A1, U+01AF-01B0, U+0300-0301, U+0303-0304, U+0308-0309, U+0323, U+0329, U+1EA0-1EF9, U+20AB;
+}
+/* latin-ext */
+@font-face {
+  font-family: 'Inter';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url("0b90c73c-e9e4-4249-91f7-d75aaf717840") format('woff2');
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C0, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+/* latin */
+@font-face {
+  font-family: 'Inter';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url("eb08b9e3-d255-49b2-ab51-191ec792d898") format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+/* cyrillic-ext */
+@font-face {
+  font-family: 'Inter';
+  font-style: normal;
+  font-weight: 600;
+  font-display: swap;
+  src: url("7aa969ae-1ddd-4e06-8bc6-4ad88a567815") format('woff2');
+  unicode-range: U+0460-052F, U+1C80-1C8A, U+20B4, U+2DE0-2DFF, U+A640-A69F, U+FE2E-FE2F;
+}
+/* cyrillic */
+@font-face {
+  font-family: 'Inter';
+  font-style: normal;
+  font-weight: 600;
+  font-display: swap;
+  src: url("85ecadd4-153e-459c-95f9-af31b4328bd4") format('woff2');
+  unicode-range: U+0301, U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116;
+}
+/* greek-ext */
+@font-face {
+  font-family: 'Inter';
+  font-style: normal;
+  font-weight: 600;
+  font-display: swap;
+  src: url("5b19f0ea-4b5f-41eb-bb37-22ac60e5ef08") format('woff2');
+  unicode-range: U+1F00-1FFF;
+}
+/* greek */
+@font-face {
+  font-family: 'Inter';
+  font-style: normal;
+  font-weight: 600;
+  font-display: swap;
+  src: url("443c20c6-741f-4f59-8503-1f74b8a706e5") format('woff2');
+  unicode-range: U+0370-0377, U+037A-037F, U+0384-038A, U+038C, U+038E-03A1, U+03A3-03FF;
+}
+/* vietnamese */
+@font-face {
+  font-family: 'Inter';
+  font-style: normal;
+  font-weight: 600;
+  font-display: swap;
+  src: url("6b6da2a3-f16b-4e24-b9eb-fe3325fed5a7") format('woff2');
+  unicode-range: U+0102-0103, U+0110-0111, U+0128-0129, U+0168-0169, U+01A0-01A1, U+01AF-01B0, U+0300-0301, U+0303-0304, U+0308-0309, U+0323, U+0329, U+1EA0-1EF9, U+20AB;
+}
+/* latin-ext */
+@font-face {
+  font-family: 'Inter';
+  font-style: normal;
+  font-weight: 600;
+  font-display: swap;
+  src: url("0b90c73c-e9e4-4249-91f7-d75aaf717840") format('woff2');
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C0, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+/* latin */
+@font-face {
+  font-family: 'Inter';
+  font-style: normal;
+  font-weight: 600;
+  font-display: swap;
+  src: url("eb08b9e3-d255-49b2-ab51-191ec792d898") format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+/* cyrillic-ext */
+@font-face {
+  font-family: 'Inter';
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url("7aa969ae-1ddd-4e06-8bc6-4ad88a567815") format('woff2');
+  unicode-range: U+0460-052F, U+1C80-1C8A, U+20B4, U+2DE0-2DFF, U+A640-A69F, U+FE2E-FE2F;
+}
+/* cyrillic */
+@font-face {
+  font-family: 'Inter';
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url("85ecadd4-153e-459c-95f9-af31b4328bd4") format('woff2');
+  unicode-range: U+0301, U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116;
+}
+/* greek-ext */
+@font-face {
+  font-family: 'Inter';
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url("5b19f0ea-4b5f-41eb-bb37-22ac60e5ef08") format('woff2');
+  unicode-range: U+1F00-1FFF;
+}
+/* greek */
+@font-face {
+  font-family: 'Inter';
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url("443c20c6-741f-4f59-8503-1f74b8a706e5") format('woff2');
+  unicode-range: U+0370-0377, U+037A-037F, U+0384-038A, U+038C, U+038E-03A1, U+03A3-03FF;
+}
+/* vietnamese */
+@font-face {
+  font-family: 'Inter';
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url("6b6da2a3-f16b-4e24-b9eb-fe3325fed5a7") format('woff2');
+  unicode-range: U+0102-0103, U+0110-0111, U+0128-0129, U+0168-0169, U+01A0-01A1, U+01AF-01B0, U+0300-0301, U+0303-0304, U+0308-0309, U+0323, U+0329, U+1EA0-1EF9, U+20AB;
+}
+/* latin-ext */
+@font-face {
+  font-family: 'Inter';
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url("0b90c73c-e9e4-4249-91f7-d75aaf717840") format('woff2');
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C0, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+/* latin */
+@font-face {
+  font-family: 'Inter';
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url("eb08b9e3-d255-49b2-ab51-191ec792d898") format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+/* cyrillic-ext */
+@font-face {
+  font-family: 'Inter';
+  font-style: normal;
+  font-weight: 800;
+  font-display: swap;
+  src: url("7aa969ae-1ddd-4e06-8bc6-4ad88a567815") format('woff2');
+  unicode-range: U+0460-052F, U+1C80-1C8A, U+20B4, U+2DE0-2DFF, U+A640-A69F, U+FE2E-FE2F;
+}
+/* cyrillic */
+@font-face {
+  font-family: 'Inter';
+  font-style: normal;
+  font-weight: 800;
+  font-display: swap;
+  src: url("85ecadd4-153e-459c-95f9-af31b4328bd4") format('woff2');
+  unicode-range: U+0301, U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116;
+}
+/* greek-ext */
+@font-face {
+  font-family: 'Inter';
+  font-style: normal;
+  font-weight: 800;
+  font-display: swap;
+  src: url("5b19f0ea-4b5f-41eb-bb37-22ac60e5ef08") format('woff2');
+  unicode-range: U+1F00-1FFF;
+}
+/* greek */
+@font-face {
+  font-family: 'Inter';
+  font-style: normal;
+  font-weight: 800;
+  font-display: swap;
+  src: url("443c20c6-741f-4f59-8503-1f74b8a706e5") format('woff2');
+  unicode-range: U+0370-0377, U+037A-037F, U+0384-038A, U+038C, U+038E-03A1, U+03A3-03FF;
+}
+/* vietnamese */
+@font-face {
+  font-family: 'Inter';
+  font-style: normal;
+  font-weight: 800;
+  font-display: swap;
+  src: url("6b6da2a3-f16b-4e24-b9eb-fe3325fed5a7") format('woff2');
+  unicode-range: U+0102-0103, U+0110-0111, U+0128-0129, U+0168-0169, U+01A0-01A1, U+01AF-01B0, U+0300-0301, U+0303-0304, U+0308-0309, U+0323, U+0329, U+1EA0-1EF9, U+20AB;
+}
+/* latin-ext */
+@font-face {
+  font-family: 'Inter';
+  font-style: normal;
+  font-weight: 800;
+  font-display: swap;
+  src: url("0b90c73c-e9e4-4249-91f7-d75aaf717840") format('woff2');
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C0, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+/* latin */
+@font-face {
+  font-family: 'Inter';
+  font-style: normal;
+  font-weight: 800;
+  font-display: swap;
+  src: url("eb08b9e3-d255-49b2-ab51-191ec792d898") format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+</style>
+<style>
+body { margin:0; background:#FBF9F5; font-family:Arial,Helvetica,sans-serif; color:#16233B; }
+a { color:#0A1628; } a:hover { color:#C89B2D; }
+input, select, button, textarea { font-family:Arial,Helvetica,sans-serif; }
+@keyframes iabspin { from { transform:rotate(0deg);} to { transform:rotate(360deg);} }
+::selection { background:#D4AF37; color:#0A1628; }
+</style>
+<script src="54efc388-2c28-40f7-9ecd-a48eb2b925a4"></script>
+<script src="adc3e3f6-c065-4a7a-bd4c-94c6c89d434a"></script>
+<script src="b7a0880d-d2d2-4f91-9afb-48a6a35c9935"></script>
+<script src="bc413bae-b382-4451-ae80-087ac31d1279"></script>
+<script src="22d60535-e7fa-47a4-a102-5d6479f5ba48"></script>
+</helmet>
+
+<div style="min-height:100vh; display:flex; flex-direction:column;">
+
+<!-- Header -->
+<div style="background:#0A1628;">
+  <div style="height:4px; background:linear-gradient(90deg,#C89B2D,#F0D98C,#C89B2D);"></div>
+  <div style="max-width:1180px; margin:0 auto; padding:18px 28px; display:flex; align-items:center; gap:20px;">
+    <div style="background:#FFFFFF; border-radius:8px; padding:8px 14px;">
+      <img src="a9cd2ffb-fceb-4a0c-af04-85ce47b875a3" alt="iAB — Insurance Academy of Botswana" style="display:block; height:44px; width:auto;">
+    </div>
+    <div style="flex:1;">
+      <div style="font-family:Georgia,'Times New Roman',serif; font-size:22px; color:#FFFFFF; letter-spacing:0.2px;">Learner Statement of Results Generator</div>
+      <div style="font-size:11px; letter-spacing:2.2px; text-transform:uppercase; color:#D4AF37; font-weight:bold; margin-top:4px;">Study. Learn. Earn.</div>
+    </div>
+    <button sc-camel-on-click="{{toggleSettings}}" style="background:transparent; border:1px solid #C89B2D; color:#D4AF37; padding:9px 18px; font-size:13px; letter-spacing:1px; cursor:pointer; border-radius:4px;">Settings</button>
+    <button sc-camel-on-click="{{clearSession}}" style="background:transparent; border:1px solid #33415C; color:#8FA0BC; padding:9px 18px; font-size:13px; letter-spacing:1px; cursor:pointer; border-radius:4px;">Clear session</button>
+  </div>
+  <!-- Stepper -->
+  <div style="max-width:1180px; margin:0 auto; padding:0 28px 18px 28px; display:flex; gap:8px;">
+    <sc-for list="{{steps}}" as="s" hint-placeholder-count="5">
+      <button sc-camel-on-click="{{s.onClick}}" disabled="{{s.disabled}}" style="{{s.style}}">{{s.n}}. {{s.label}}</button>
+    </sc-for>
+  </div>
+</div>
+
+<!-- Settings drawer -->
+<sc-if value="{{settingsOpen}}" hint-placeholder-val="{{false}}">
+  <div style="background:#0F1E36; border-bottom:3px solid #C89B2D; padding:22px 0;">
+    <div style="max-width:1180px; margin:0 auto; padding:0 28px;">
+      <div style="font-family:Georgia,serif; font-size:17px; color:#FFFFFF; margin-bottom:4px;">Central settings</div>
+      <div style="font-size:12px; color:#8FA0BC; margin-bottom:16px;">Single source of truth used on every statement. Changes apply immediately to previews and generated PDFs, and are saved on this computer.</div>
+      <div style="display:flex; align-items:center; gap:16px; margin-bottom:16px; flex-wrap:wrap;">
+        <span style="font-size:11px; letter-spacing:1px; text-transform:uppercase; color:#D4AF37; font-weight:bold;">Official iAB logo</span>
+        <div style="background:#FFFFFF; border-radius:6px; padding:6px 12px;">
+          <div style="{{logoPreviewStyle}}"></div>
+        </div>
+        <button sc-camel-on-click="{{pickLogo}}" style="background:transparent; border:1px solid #C89B2D; color:#D4AF37; padding:7px 14px; font-size:12px; cursor:pointer; border-radius:4px;">Upload logo…</button>
+        <button sc-camel-on-click="{{resetLogo}}" style="background:transparent; border:1px solid #33415C; color:#8FA0BC; padding:7px 14px; font-size:12px; cursor:pointer; border-radius:4px;">Restore official logo</button>
+        <input type="file" accept="image/*" sc-camel-on-change="{{onLogoFile}}" ref="{{logoFileRef}}" style="display:none;">
+      </div>
+      <div style="display:grid; grid-template-columns:repeat(4,1fr); gap:12px 16px;">
+        <sc-for list="{{settingFields}}" as="f" hint-placeholder-count="8">
+          <label style="display:flex; flex-direction:column; gap:5px; font-size:11px; letter-spacing:1px; text-transform:uppercase; color:#D4AF37; font-weight:bold;">{{f.label}}
+            <input value="{{f.value}}" sc-camel-on-change="{{f.onChange}}" style="background:#0A1628; border:1px solid #33415C; color:#FFFFFF; padding:8px 10px; font-size:13px; border-radius:4px; letter-spacing:normal; text-transform:none; font-weight:normal;">
+          </label>
+        </sc-for>
+      </div>
+      <div style="margin-top:14px; display:flex; gap:10px; align-items:center; flex-wrap:wrap;">
+        <button sc-camel-on-click="{{saveSettings}}" style="background:#C89B2D; border:none; color:#0A1628; font-weight:bold; padding:8px 20px; font-size:12px; cursor:pointer; border-radius:4px;">Save settings</button>
+        <button sc-camel-on-click="{{resetSettings}}" style="background:transparent; border:1px solid #33415C; color:#8FA0BC; padding:8px 16px; font-size:12px; cursor:pointer; border-radius:4px;">Reset settings</button>
+        <button sc-camel-on-click="{{exportSettings}}" style="background:transparent; border:1px solid #33415C; color:#8FA0BC; padding:8px 16px; font-size:12px; cursor:pointer; border-radius:4px;">Export settings as JSON</button>
+        <button sc-camel-on-click="{{pickSettingsFile}}" style="background:transparent; border:1px solid #33415C; color:#8FA0BC; padding:8px 16px; font-size:12px; cursor:pointer; border-radius:4px;">Import settings from JSON</button>
+        <input type="file" accept=".json,application/json" sc-camel-on-change="{{onSettingsFile}}" ref="{{settingsFileRef}}" style="display:none;">
+        <button sc-camel-on-click="{{toggleSettings}}" style="background:transparent; border:1px solid #C89B2D; color:#D4AF37; padding:8px 20px; font-size:12px; cursor:pointer; border-radius:4px;">Done</button>
+        <sc-if value="{{hasSettingsMsg}}" hint-placeholder-val="{{false}}">
+          <span style="font-size:12px; color:#7FD1A0;">{{settingsMsg}}</span>
+        </sc-if>
+      </div>
+    </div>
+  </div>
+</sc-if>
+
+<div style="max-width:1180px; margin:0 auto; padding:30px 28px 60px 28px; width:100%; box-sizing:border-box; flex:1;">
+
+<!-- STEP 1: UPLOAD -->
+<sc-if value="{{showUpload}}" hint-placeholder-val="{{true}}">
+  <div>
+    <div style="font-family:Georgia,serif; font-size:26px; color:#0A1628; margin-bottom:6px;">Upload results workbook</div>
+    <div style="font-size:14px; color:#5A6B84; margin-bottom:22px; max-width:640px; line-height:1.5;">Upload the intake results workbook. Excel (.xlsx) is the preferred format; .xls and .csv are also accepted. All learner data is processed locally in this browser — nothing is uploaded to a server.</div>
+    <div sc-camel-on-click="{{pickFile}}" sc-camel-on-drag-over="{{onDragOver}}" sc-camel-on-drop="{{onDrop}}" style="{{dropzoneStyle}}">
+      <div style="font-size:44px; color:#C89B2D; font-family:Georgia,serif;">⇪</div>
+      <div style="font-family:Georgia,serif; font-size:19px; color:#0A1628; margin-top:8px;">Drag &amp; drop the workbook here</div>
+      <div style="font-size:13px; color:#5A6B84; margin-top:6px;">or click to browse — .xlsx (preferred), .xls, .csv</div>
+    </div>
+    <input type="file" accept=".xlsx,.xls,.csv" sc-camel-on-change="{{onFileInput}}" ref="{{fileInputRef}}" style="display:none;">
+    <sc-if value="{{fileError}}" hint-placeholder-val="{{false}}">
+      <div style="margin-top:14px; background:#FDECEC; border:1px solid #C0392B; color:#7B241C; padding:12px 16px; font-size:13px; border-radius:4px; max-width:640px;">
+        <div>{{fileError}}</div>
+        <sc-if value="{{hasErrorDetail}}" hint-placeholder-val="{{false}}">
+          <details style="margin-top:8px;">
+            <summary style="cursor:pointer; font-size:12px; color:#9B4A3E;">Technical details</summary>
+            <pre style="font-size:11px; white-space:pre-wrap; color:#7B241C; margin:6px 0 0 0;">{{fileErrorDetail}}</pre>
+          </details>
+        </sc-if>
+      </div>
+    </sc-if>
+    <sc-if value="{{sheetNotice}}" hint-placeholder-val="{{false}}">
+      <div style="margin-top:14px; background:#FBF3DC; border:1px solid #C89B2D; color:#8A6D1C; padding:12px 16px; font-size:13px; border-radius:4px; max-width:640px;">{{sheetNotice}}</div>
+    </sc-if>
+    <sc-if value="{{hasFile}}" hint-placeholder-val="{{false}}">
+      <div style="margin-top:22px; background:#FFFFFF; border:1px solid #E3DFD5; border-top:3px solid #C89B2D; padding:20px 24px; border-radius:4px;">
+        <div style="font-family:Georgia,serif; font-size:16px; color:#0A1628; margin-bottom:12px;">Workbook summary</div>
+        <div style="display:grid; grid-template-columns:repeat(6,auto); gap:10px 34px; justify-content:start; font-size:13px;">
+          <sc-for list="{{fileStats}}" as="st" hint-placeholder-count="6">
+            <div>
+              <div style="font-size:10px; letter-spacing:1.6px; text-transform:uppercase; color:#8A7B54; font-weight:bold; margin-bottom:3px;">{{st.label}}</div>
+              <div style="font-size:14px; color:#16233B; font-weight:bold;">{{st.value}}</div>
+            </div>
+          </sc-for>
+        </div>
+        <div style="display:flex; gap:14px; align-items:end; margin-top:18px; flex-wrap:wrap;">
+          <label style="display:flex; flex-direction:column; gap:5px; font-size:11px; letter-spacing:1px; text-transform:uppercase; color:#8A7B54; font-weight:bold;">Worksheet
+            <sc-raw-select value="{{activeSheet}}" sc-camel-on-change="{{onSheetSelect}}" style="border:1px solid #C9C2B2; background:#FFFFFF; padding:9px 10px; font-size:13px; border-radius:4px; min-width:220px;">
+              <sc-for list="{{sheetOptions}}" as="o" hint-placeholder-count="2">
+                <option value="{{o.v}}">{{o.label}}</option>
+              </sc-for>
+            </sc-raw-select>
+          </label>
+          <button sc-camel-on-click="{{goMapping}}" style="background:#0A1628; color:#FFFFFF; border:none; padding:11px 26px; font-size:14px; cursor:pointer; border-radius:4px; font-weight:bold;">Continue to column mapping →</button>
+        </div>
+      </div>
+    </sc-if>
+    <div style="margin-top:26px; display:flex; gap:12px; align-items:center;">
+      <button sc-camel-on-click="{{downloadTemplate}}" style="background:transparent; border:1px solid #C89B2D; color:#8A6D1C; padding:10px 18px; font-size:13px; cursor:pointer; border-radius:4px;">Download blank Excel results template</button>
+      <span style="font-size:12px; color:#8A96A8;">Matches the March 2026 master list layout (Mod 1.1 … Mod 5.2, Form Tot, Exam Mark, Resit Mark, Overall Mark).</span>
+    </div>
+  </div>
+</sc-if>
+
+<!-- STEP 2: COURSE + MAPPING -->
+<sc-if value="{{showMapping}}" hint-placeholder-val="{{false}}">
+  <div>
+    <div style="font-family:Georgia,serif; font-size:26px; color:#0A1628; margin-bottom:6px;">Course structure &amp; column mapping</div>
+    <div style="font-size:14px; color:#5A6B84; margin-bottom:20px; max-width:720px; line-height:1.5;">Mappings below were suggested automatically from the workbook headings. Correct any of them, then continue. Confirmed mappings are saved on this computer and reused for workbooks with the same layout.</div>
+
+    <div style="background:#FFFFFF; border:1px solid #E3DFD5; border-top:3px solid #C89B2D; padding:20px 24px; border-radius:4px; margin-bottom:18px;">
+      <div style="font-family:Georgia,serif; font-size:16px; color:#0A1628; margin-bottom:10px;">Course structure</div>
+      <div style="display:flex; gap:26px; flex-wrap:wrap;">
+        <label style="display:flex; gap:8px; align-items:center; font-size:14px; cursor:pointer;">
+          <input type="radio" name="cmode" checked="{{modeRow}}" sc-camel-on-change="{{setModeRow}}"> Multiple courses in one worksheet — read the programme from each learner row
+        </label>
+        <label style="display:flex; gap:8px; align-items:center; font-size:14px; cursor:pointer;">
+          <input type="radio" name="cmode" checked="{{modeSheet}}" sc-camel-on-change="{{setModeSheet}}"> One course for the whole worksheet
+        </label>
+        <sc-if value="{{modeSheet}}" hint-placeholder-val="{{false}}">
+          <sc-raw-select value="{{sheetCourse}}" sc-camel-on-change="{{onSheetCourse}}" style="border:1px solid #C9C2B2; background:#FFFFFF; padding:8px 10px; font-size:13px; border-radius:4px;">
+            <sc-for list="{{courseOptions}}" as="o" hint-placeholder-count="4">
+              <option value="{{o.v}}">{{o.label}}</option>
+            </sc-for>
+          </sc-raw-select>
+        </sc-if>
+      </div>
+    </div>
+
+    <div style="background:#FFFFFF; border:1px solid #E3DFD5; border-top:3px solid #C89B2D; padding:20px 24px; border-radius:4px; margin-bottom:18px;">
+      <div style="display:flex; align-items:baseline; gap:14px; margin-bottom:14px;">
+        <div style="font-family:Georgia,serif; font-size:16px; color:#0A1628;">Learner &amp; result columns</div>
+        <button sc-camel-on-click="{{resetMapping}}" style="background:transparent; border:1px solid #C9C2B2; color:#5A6B84; padding:5px 12px; font-size:11px; cursor:pointer; border-radius:4px;">Reset saved mapping</button>
+      </div>
+      <div style="display:grid; grid-template-columns:repeat(3,1fr); gap:12px 20px;">
+        <sc-for list="{{mappingFields}}" as="f" hint-placeholder-count="12">
+          <label style="display:flex; flex-direction:column; gap:4px; font-size:11px; letter-spacing:0.8px; text-transform:uppercase; color:#8A7B54; font-weight:bold;">
+            <span>{{f.label}} <span style="color:#C0392B;">{{f.req}}</span></span>
+            <sc-raw-select value="{{f.col}}" sc-camel-on-change="{{f.onChange}}" style="border:1px solid #C9C2B2; background:#FFFFFF; padding:8px 9px; font-size:12px; border-radius:4px; letter-spacing:normal; text-transform:none; font-weight:normal; color:#16233B;">
+              <sc-for list="{{headerOptions}}" as="o" hint-placeholder-count="10">
+                <option value="{{o.v}}">{{o.label}}</option>
+              </sc-for>
+            </sc-raw-select>
+          </label>
+        </sc-for>
+      </div>
+    </div>
+
+    <div style="background:#FFFFFF; border:1px solid #E3DFD5; border-top:3px solid #C89B2D; padding:20px 24px; border-radius:4px; margin-bottom:22px;">
+      <div style="font-family:Georgia,serif; font-size:16px; color:#0A1628; margin-bottom:4px;">Module mark columns per programme</div>
+      <div style="font-size:12px; color:#5A6B84; margin-bottom:14px;">Each assessment item on the statement reads its mark from the workbook column selected here.</div>
+      <sc-for list="{{moduleMapCourses}}" as="c" hint-placeholder-count="1">
+        <div style="margin-bottom:18px;">
+          <div style="font-size:12px; font-weight:bold; letter-spacing:1.4px; text-transform:uppercase; color:#0A1628; border-bottom:2px solid #C89B2D; display:inline-block; padding-bottom:3px; margin-bottom:10px;">{{c.name}}</div>
+          <div style="display:grid; grid-template-columns:repeat(2,1fr); gap:8px 24px;">
+            <sc-for list="{{c.items}}" as="it" hint-placeholder-count="8">
+              <div style="display:flex; gap:10px; align-items:center; font-size:12px;">
+                <span style="min-width:64px; font-weight:bold; color:#8A7B54;">{{it.module}}</span>
+                <span style="flex:1; color:#2C374A; line-height:1.35;">{{it.label}}</span>
+                <sc-raw-select value="{{it.col}}" sc-camel-on-change="{{it.onChange}}" style="border:1px solid #C9C2B2; background:#FFFFFF; padding:6px 8px; font-size:12px; border-radius:4px; width:180px;">
+                  <sc-for list="{{headerOptions}}" as="o" hint-placeholder-count="10">
+                    <option value="{{o.v}}">{{o.label}}</option>
+                  </sc-for>
+                </sc-raw-select>
+              </div>
+            </sc-for>
+          </div>
+        </div>
+      </sc-for>
+    </div>
+
+    <div style="display:flex; gap:12px;">
+      <button sc-camel-on-click="{{goUpload}}" style="background:transparent; border:1px solid #C9C2B2; color:#5A6B84; padding:11px 22px; font-size:14px; cursor:pointer; border-radius:4px;">← Back</button>
+      <button sc-camel-on-click="{{runValidation}}" style="background:#0A1628; color:#FFFFFF; border:none; padding:11px 26px; font-size:14px; cursor:pointer; border-radius:4px; font-weight:bold;">Validate learner data →</button>
+    </div>
+  </div>
+</sc-if>
+
+<!-- STEP 3: VALIDATION -->
+<sc-if value="{{showValidate}}" hint-placeholder-val="{{false}}">
+  <div>
+    <div style="font-family:Georgia,serif; font-size:26px; color:#0A1628; margin-bottom:6px;">Data validation</div>
+    <div style="font-size:14px; color:#5A6B84; margin-bottom:20px;">Errors block PDF generation for the affected learner only. Warnings do not block generation.</div>
+    <div style="display:flex; gap:10px; margin-bottom:16px; flex-wrap:wrap; align-items:center;">
+      <sc-for list="{{filterButtons}}" as="fb" hint-placeholder-count="4">
+        <button sc-camel-on-click="{{fb.onClick}}" style="{{fb.style}}">{{fb.label}}</button>
+      </sc-for>
+      <div style="flex:1;"></div>
+      <button sc-camel-on-click="{{downloadReport}}" style="background:transparent; border:1px solid #C89B2D; color:#8A6D1C; padding:8px 16px; font-size:12px; cursor:pointer; border-radius:4px;">Download CSV validation report</button>
+    </div>
+    <div style="background:#FFFFFF; border:1px solid #E3DFD5; border-radius:4px; overflow:hidden;">
+      <div style="display:grid; grid-template-columns:64px 1.4fr 1fr 1.5fr 0.8fr 0.8fr 2fr; gap:0 14px; padding:10px 16px; background:#0A1628; color:#D4AF37; font-size:10px; letter-spacing:1.4px; text-transform:uppercase; font-weight:bold;">
+        <div>Row</div><div>Student name</div><div>Omang / Passport</div><div>Course</div><div>Intake</div><div>Status</div><div>Message</div>
+      </div>
+      <sc-for list="{{visibleRows}}" as="r" hint-placeholder-count="8">
+        <div style="display:grid; grid-template-columns:64px 1.4fr 1fr 1.5fr 0.8fr 0.8fr 2fr; gap:0 14px; padding:9px 16px; border-top:1px solid #F0EDE4; font-size:12.5px; align-items:center;">
+          <div style="color:#8A96A8;">{{r.rowNum}}</div>
+          <div style="font-weight:bold;">{{r.name}}</div>
+          <div>{{r.idno}}</div>
+          <div>
+            <sc-if value="{{r.needsCourse}}" hint-placeholder-val="{{false}}">
+              <sc-raw-select value="{{r.courseOverride}}" sc-camel-on-change="{{r.onCourse}}" style="border:1px solid #C0392B; background:#FFF8F6; padding:5px 6px; font-size:11.5px; border-radius:4px; width:100%;">
+                <sc-for list="{{courseOptionsWithBlank}}" as="o" hint-placeholder-count="5">
+                  <option value="{{o.v}}">{{o.label}}</option>
+                </sc-for>
+              </sc-raw-select>
+            </sc-if>
+            <sc-if value="{{r.hasCourse}}" hint-placeholder-val="{{true}}">
+              <span>{{r.course}}</span>
+            </sc-if>
+          </div>
+          <div>{{r.intake}}</div>
+          <div><span style="{{r.badgeStyle}}">{{r.status}}</span></div>
+          <div style="color:#5A6B84; line-height:1.35;">{{r.msg}}</div>
+        </div>
+      </sc-for>
+    </div>
+    <div style="display:flex; gap:12px; margin-top:20px;">
+      <button sc-camel-on-click="{{goMapping}}" style="background:transparent; border:1px solid #C9C2B2; color:#5A6B84; padding:11px 22px; font-size:14px; cursor:pointer; border-radius:4px;">← Back to mapping</button>
+      <button sc-camel-on-click="{{goPreview}}" disabled="{{noValid}}" style="{{previewBtnStyle}}">Preview statements →</button>
+    </div>
+  </div>
+</sc-if>
+
+<!-- STEP 4: PREVIEW -->
+<sc-if value="{{showPreview}}" hint-placeholder-val="{{false}}">
+  <div>
+    <div style="display:flex; align-items:center; gap:14px; margin-bottom:16px; flex-wrap:wrap;">
+      <div style="font-family:Georgia,serif; font-size:26px; color:#0A1628; flex:1;">Statement preview</div>
+      <button sc-camel-on-click="{{prevLearner}}" style="background:#FFFFFF; border:1px solid #C9C2B2; padding:9px 14px; cursor:pointer; border-radius:4px; font-size:13px;">← Previous</button>
+      <sc-raw-select value="{{previewIdx}}" sc-camel-on-change="{{onLearnerSelect}}" style="border:1px solid #C9C2B2; background:#FFFFFF; padding:9px 10px; font-size:13px; border-radius:4px; max-width:340px;">
+        <sc-for list="{{learnerOptions}}" as="o" hint-placeholder-count="6">
+          <option value="{{o.v}}">{{o.label}}</option>
+        </sc-for>
+      </sc-raw-select>
+      <button sc-camel-on-click="{{nextLearner}}" style="background:#FFFFFF; border:1px solid #C9C2B2; padding:9px 14px; cursor:pointer; border-radius:4px; font-size:13px;">Next →</button>
+      <div style="display:flex; border:1px solid #C9C2B2; border-radius:4px; overflow:hidden;">
+        <button sc-camel-on-click="{{zoomOut}}" style="background:#FFFFFF; border:none; padding:9px 13px; cursor:pointer; font-size:14px;">−</button>
+        <button sc-camel-on-click="{{fitPage}}" style="background:#FFFFFF; border:none; border-left:1px solid #E3DFD5; border-right:1px solid #E3DFD5; padding:9px 13px; cursor:pointer; font-size:12px;">Fit</button>
+        <button sc-camel-on-click="{{zoomIn}}" style="background:#FFFFFF; border:none; padding:9px 13px; cursor:pointer; font-size:14px;">+</button>
+      </div>
+      <span style="font-size:12px; color:#8A96A8;">{{zoomLabel}}</span>
+    </div>
+    <div style="display:flex; gap:12px; margin-bottom:16px;">
+      <button sc-camel-on-click="{{goValidate}}" style="background:transparent; border:1px solid #C9C2B2; color:#5A6B84; padding:10px 18px; font-size:13px; cursor:pointer; border-radius:4px;">← Back to validation</button>
+      <button sc-camel-on-click="{{goMapping}}" style="background:transparent; border:1px solid #C9C2B2; color:#5A6B84; padding:10px 18px; font-size:13px; cursor:pointer; border-radius:4px;">Return to mapping</button>
+      <button sc-camel-on-click="{{generateSelected}}" style="background:#C89B2D; color:#0A1628; border:none; padding:10px 22px; font-size:13px; font-weight:bold; cursor:pointer; border-radius:4px;">Generate selected learner PDF</button>
+      <button sc-camel-on-click="{{goGenerate}}" style="background:#0A1628; color:#FFFFFF; border:none; padding:10px 22px; font-size:13px; font-weight:bold; cursor:pointer; border-radius:4px;">Batch generation →</button>
+    </div>
+    <div style="background:#8D9099; padding:34px; border-radius:4px; overflow:auto; max-height:78vh;" ref="{{previewScrollRef}}">
+      <div style="{{previewFrameStyle}}">
+        <div ref="{{previewRef}}" style="{{previewInnerStyle}}"></div>
+      </div>
+    </div>
+  </div>
+</sc-if>
+
+<!-- STEP 5: GENERATE -->
+<sc-if value="{{showGenerate}}" hint-placeholder-val="{{false}}">
+  <div>
+    <div style="font-family:Georgia,serif; font-size:26px; color:#0A1628; margin-bottom:6px;">Generate statements</div>
+    <div style="font-size:14px; color:#5A6B84; margin-bottom:18px;">{{generateSummary}}</div>
+    <div style="background:#FFFFFF; border:1px solid #E3DFD5; border-radius:4px; padding:14px 20px; margin-bottom:20px; max-width:720px;">
+      <div style="font-size:11px; letter-spacing:1.4px; text-transform:uppercase; color:#8A7B54; font-weight:bold; margin-bottom:8px;">Overall course result source</div>
+      <div style="display:flex; gap:26px; flex-wrap:wrap;">
+        <label style="display:flex; gap:8px; align-items:center; font-size:13.5px; cursor:pointer;">
+          <input type="radio" name="osrc" checked="{{srcWorkbook}}" sc-camel-on-change="{{setSrcWorkbook}}"> Workbook value (default) — calculated value used only where the workbook is blank
+        </label>
+        <label style="display:flex; gap:8px; align-items:center; font-size:13.5px; cursor:pointer;">
+          <input type="radio" name="osrc" checked="{{srcCalculated}}" sc-camel-on-change="{{setSrcCalculated}}"> Calculated value (30% assignments + 70% effective exam)
+        </label>
+      </div>
+    </div>
+    <div style="display:flex; gap:12px; margin-bottom:26px; flex-wrap:wrap;">
+      <button sc-camel-on-click="{{generateAllZip}}" disabled="{{busy}}" style="{{genAllStyle}}">Generate all valid statements — download ZIP</button>
+      <button sc-camel-on-click="{{generateSelected}}" disabled="{{busy}}" style="{{genOneStyle}}">Generate selected statement only</button>
+      <button sc-camel-on-click="{{cancelBatch}}" disabled="{{notBusy}}" style="{{cancelStyle}}">Cancel batch generation</button>
+      <button sc-camel-on-click="{{goPreview}}" style="background:transparent; border:1px solid #C9C2B2; color:#5A6B84; padding:11px 20px; font-size:13px; cursor:pointer; border-radius:4px;">← Back to preview</button>
+    </div>
+    <sc-if value="{{progressVisible}}" hint-placeholder-val="{{false}}">
+      <div style="background:#FFFFFF; border:1px solid #E3DFD5; border-top:3px solid #C89B2D; padding:22px 26px; border-radius:4px; max-width:720px;">
+        <div style="display:flex; justify-content:space-between; font-size:13px; margin-bottom:10px;">
+          <span style="font-weight:bold; color:#0A1628;">{{progressLabel}}</span>
+          <span style="color:#8A7B54; font-weight:bold;">{{progressPct}}%</span>
+        </div>
+        <div style="height:10px; background:#F0EDE4; border-radius:6px; overflow:hidden;">
+          <div style="{{progressBarStyle}}"></div>
+        </div>
+        <div style="display:flex; gap:30px; margin-top:14px; font-size:12.5px; color:#5A6B84;">
+          <span>Total: <b>{{progTotal}}</b></span>
+          <span>Completed: <b style="color:#1E7A45;">{{progDone}}</b></span>
+          <span>Failed: <b style="color:#C0392B;">{{progFailed}}</b></span>
+          <span>{{progStatus}}</span>
+        </div>
+      </div>
+    </sc-if>
+    <sc-if value="{{hasLog}}" hint-placeholder-val="{{false}}">
+      <div style="margin-top:18px; background:#FFFFFF; border:1px solid #E3DFD5; border-radius:4px; padding:14px 20px; max-width:720px; max-height:260px; overflow:auto; font-size:12px; line-height:1.7; color:#5A6B84;">
+        <sc-for list="{{genLog}}" as="l" hint-placeholder-count="3">
+          <div style="{{l.style}}">{{l.text}}</div>
+        </sc-for>
+      </div>
+    </sc-if>
+  </div>
+</sc-if>
+
+</div>
+
+<!-- Footer -->
+<div style="background:#0A1628; padding:16px 28px; display:flex; justify-content:center; gap:26px; font-size:11.5px; color:#8FA0BC; flex-wrap:wrap;">
+  <span style="color:#D4AF37; font-weight:bold;">Insurance Academy of Botswana</span>
+  <span>BQA ETP No.: ETP0198</span>
+  <span>TVET No.: TVET 000700</span>
+  <span>HRDC ACCREDITED</span>
+  <span>All learner data stays in this browser</span>
+</div>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script="">@@APP_SCRIPT@@</script>
+
+
+</body></html>

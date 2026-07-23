@@ -1,0 +1,44 @@
+# Graphify exclusions for iab-statement-generator
+# Excludes VCS, generated artefacts, caches, secrets and binaries.
+# Source (HTML/CSS/JS), SQL, README/docs and relevant assets are NOT excluded.
+
+.git/
+.git
+graphify-out/
+node_modules/
+.venv/
+venv/
+__pycache__/
+.pytest_cache/
+.cache/
+.DS_Store
+
+# Uploads / source workbooks (never stored, never graphed)
+uploads/
+*.xlsx
+*.xls
+*.xlsm
+*.csv
+
+# Generated output
+out/
+dist/
+build/
+tmp/
+.tmp/
+verification-out/
+*.pdf
+*.zip
+
+# Database dumps
+*.dump
+*.sql.gz
+*.bak
+
+# Secrets
+.env
+.env.*
+*.pem
+*.key
+secrets/
+supabase-config.local.json

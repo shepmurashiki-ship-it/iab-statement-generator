@@ -1,0 +1,114 @@
+[
+  {
+    "uuid": "a9cd2ffb-fceb-4a0c-af04-85ce47b875a3",
+    "mime": "image/png",
+    "bytes": 1163398,
+    "compressed": false,
+    "external": ""
+  },
+  {
+    "uuid": "54efc388-2c28-40f7-9ecd-a48eb2b925a4",
+    "mime": "application/javascript",
+    "bytes": 881727,
+    "compressed": true,
+    "external": ""
+  },
+  {
+    "uuid": "22d60535-e7fa-47a4-a102-5d6479f5ba48",
+    "mime": "application/javascript",
+    "bytes": 364463,
+    "compressed": true,
+    "external": ""
+  },
+  {
+    "uuid": "bc413bae-b382-4451-ae80-087ac31d1279",
+    "mime": "application/javascript",
+    "bytes": 198689,
+    "compressed": true,
+    "external": ""
+  },
+  {
+    "uuid": "6eab1e99-faa8-451b-bf8e-2677a17e9227",
+    "mime": "text/javascript",
+    "bytes": 131835,
+    "compressed": true,
+    "external": "https://unpkg.com/react-dom@18.3.1/umd/react-dom.production.min.js"
+  },
+  {
+    "uuid": "adc3e3f6-c065-4a7a-bd4c-94c6c89d434a",
+    "mime": "application/javascript",
+    "bytes": 97630,
+    "compressed": true,
+    "external": ""
+  },
+  {
+    "uuid": "0b90c73c-e9e4-4249-91f7-d75aaf717840",
+    "mime": "font/woff2",
+    "bytes": 85272,
+    "compressed": false,
+    "external": ""
+  },
+  {
+    "uuid": "c9a81fdd-ed2b-4465-a359-caa6bea810bc",
+    "mime": "text/javascript",
+    "bytes": 66404,
+    "compressed": true,
+    "external": ""
+  },
+  {
+    "uuid": "eb08b9e3-d255-49b2-ab51-191ec792d898",
+    "mime": "font/woff2",
+    "bytes": 48432,
+    "compressed": false,
+    "external": ""
+  },
+  {
+    "uuid": "7aa969ae-1ddd-4e06-8bc6-4ad88a567815",
+    "mime": "font/woff2",
+    "bytes": 25844,
+    "compressed": false,
+    "external": ""
+  },
+  {
+    "uuid": "443c20c6-741f-4f59-8503-1f74b8a706e5",
+    "mime": "font/woff2",
+    "bytes": 19044,
+    "compressed": false,
+    "external": ""
+  },
+  {
+    "uuid": "85ecadd4-153e-459c-95f9-af31b4328bd4",
+    "mime": "font/woff2",
+    "bytes": 18744,
+    "compressed": false,
+    "external": ""
+  },
+  {
+    "uuid": "5b19f0ea-4b5f-41eb-bb37-22ac60e5ef08",
+    "mime": "font/woff2",
+    "bytes": 11272,
+    "compressed": false,
+    "external": ""
+  },
+  {
+    "uuid": "a5d26020-7a62-4e05-a72c-c23cd6e37b47",
+    "mime": "text/javascript",
+    "bytes": 10751,
+    "compressed": true,
+    "external": "https://unpkg.com/react@18.3.1/umd/react.production.min.js"
+  },
+  {
+    "uuid": "6b6da2a3-f16b-4e24-b9eb-fe3325fed5a7",
+    "mime": "font/woff2",
+    "bytes": 10280,
+    "compressed": false,
+    "external": ""
+  },
+  {
+    "uuid": "b7a0880d-d2d2-4f91-9afb-48a6a35c9935",
+    "mime": "application/javascript",
+    "bytes": 2749,
+    "compressed": true,
+    "external": ""
+  }
+]

@@ -1,0 +1,4 @@
+graphify-out/
+verification-out/
+node_modules/
+.DS_Store
